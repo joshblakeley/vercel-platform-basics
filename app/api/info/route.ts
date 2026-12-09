@@ -7,9 +7,6 @@ import { deploymentInfo } from "@/lib/deployment";
 // what we want: each call should show which live deployment and instance answered.
 export async function GET() {
   await connection();
-  // Deliberately broken for the rollback exercise: simulates a dependency
-  // failing at request time. The build still passes, so only traffic finds it.
-  throw new Error("Simulated failure: upstream dependency unavailable");
   return Response.json(deploymentInfo(), {
     headers: { "Cache-Control": "no-store" },
   });

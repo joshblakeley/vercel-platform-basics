@@ -5,7 +5,7 @@
 
 // Bump this between deploys so you can see, at a glance, which build answered.
 // It is the quickest way to watch preview -> promote -> rollback happen.
-export const RELEASE = "v3";
+export const RELEASE = "v2";
 
 // One id per function instance, created the first time this module handles a
 // request. If two requests report the same instanceId, they shared an instance.
