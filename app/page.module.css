@@ -1,0 +1,31 @@
+.main {
+  max-width: 640px;
+  margin: 64px auto;
+  padding: 0 24px;
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+.release {
+  color: #666;
+}
+
+.grid {
+  margin: 24px 0;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 14px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.row dt {
+  color: #666;
+}
+
+.hint {
+  font-size: 14px;
+}
